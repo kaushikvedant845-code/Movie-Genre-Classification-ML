@@ -1,0 +1,20 @@
+.venv/
+.venv312/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Raw dataset files are not redistributed here; see data/README.md
+data/train_data.txt
+data/test_data.txt
+data/test_data_solution.txt
+
+# Generated outputs are recreated by train_model.py
+models/*
+!models/.gitkeep
+plots/*
+!plots/.gitkeep
+results/*
+!results/.gitkeep
