@@ -1,0 +1,4 @@
+Model,Accuracy,Macro_Precision,Macro_Recall,Macro_F1
+Logistic Regression,0.584340,0.410475,0.444656,0.419934
+Linear SVM,0.585539,0.397410,0.402771,0.393383
+Multinomial Naive Bayes,0.491838,0.387348,0.092838,0.089291
